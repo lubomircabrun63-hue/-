@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "handtweaks",
+  "version": "1.0.0",
+  "name": "Hand Tweaks",
+  "environment": "client",
+  "entrypoints": { "client": ["handtweaks.HandTweaks"] },
+  "mixins": ["handtweaks.mixins.json"],
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
